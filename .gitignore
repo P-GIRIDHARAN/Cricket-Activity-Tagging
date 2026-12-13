@@ -20,8 +20,8 @@ yolo11*.pt
 !weights/**/*.pt
 
 # large intermediate outputs
-outputs/eval/**/*.json.gz
 outputs/tmp/
+outputs/new_samples/
 data/real_detector.yaml
 data/dsr/
 data/roles_real/

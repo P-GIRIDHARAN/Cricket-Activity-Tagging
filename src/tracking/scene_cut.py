@@ -18,7 +18,6 @@ class SceneCutDetector:
         self.min_gap = min_gap
         self._prev_hist: np.ndarray | None = None
         self._since_cut = 10**9
-        self.last_distance = 0.0
 
     @staticmethod
     def _hist(frame: np.ndarray) -> np.ndarray:
@@ -33,11 +32,9 @@ class SceneCutDetector:
         self._since_cut += 1
         if self._prev_hist is None:
             self._prev_hist = hist
-            self.last_distance = 0.0
             return False
         d = float(cv2.compareHist(self._prev_hist, hist, cv2.HISTCMP_BHATTACHARYYA))
         self._prev_hist = hist
-        self.last_distance = d
         if d > self.threshold and self._since_cut >= self.min_gap:
             self._since_cut = 0
             return True

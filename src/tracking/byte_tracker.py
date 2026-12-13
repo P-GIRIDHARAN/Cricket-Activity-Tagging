@@ -31,7 +31,6 @@ class Track:
     last_frame: int
     state: int = TRACKED
     activated: bool = False
-    hits: int = 1
     det_index: int = -1  # index into the current frame's detection array (-1 if not matched this frame)
     history: list = field(default_factory=list)
 
@@ -159,5 +158,4 @@ class ByteTracker:
         t.score = float(det[4])
         t.last_frame = self.frame_id
         t.state = TRACKED
-        t.hits += 1
         t.det_index = det_index

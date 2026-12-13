@@ -37,11 +37,6 @@ ACTIVITY_COLORS = {
 # The three classes required by the assessment. Helper classes are mapped to "other_event" in the
 # "target view" of the evaluation so that the required-class metrics are reported separately.
 TARGET_ACTIVITIES = ["wide", "leg_bye", "boundary"]
-HELPER_ACTIVITIES = ["no_event", "normal"]
-
-
-def role_index(name: str) -> int:
-    return ROLE_CLASSES.index(normalize_role(name))
 
 
 def normalize_role(name: str) -> str:

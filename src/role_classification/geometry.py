@@ -90,7 +90,7 @@ class PitchEstimator:
             if frac < self.min_area or frac > self.max_area:
                 continue
             pts = np.column_stack(np.where(labels == i))[:, ::-1].astype(np.float32)
-            (cx, cy), (rw, rh), ang = cv2.minAreaRect(pts)
+            (cx, cy), (rw, rh), _ = cv2.minAreaRect(pts)
             long_side, short_side = max(rw, rh), max(min(rw, rh), 1.0)
             elong = long_side / short_side
             if elong < self.min_elong:
