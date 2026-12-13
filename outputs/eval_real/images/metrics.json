@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "gt": "data/roboflow/gt_test.json",
+    "num_images": 12,
+    "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+    "role_classifier": "RoleNet"
+  },
+  "results": {
+    "full (RoleNet + geometry + constraints)": {
+      "per_class": {
+        "striker": {
+          "AP50": 0.10891089108910891,
+          "AP50_95": 0.05445544554455446,
+          "num_gt": 10,
+          "precision": 1.0,
+          "recall": 0.1,
+          "f1": 0.18181818181818182,
+          "tp": 1,
+          "fp": 0,
+          "fn": 9
+        },
+        "non_striker": {
+          "AP50": NaN,
+          "AP50_95": NaN,
+          "num_gt": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0
+        },
+        "umpire": {
+          "AP50": 1.0,
+          "AP50_95": 0.8606435643564356,
+          "num_gt": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0
+        },
+        "wicketkeeper": {
+          "AP50": NaN,
+          "AP50_95": NaN,
+          "num_gt": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "AP50": 0.12234794908062235,
+          "AP50_95": 0.05763790664780764,
+          "num_gt": 12,
+          "precision": 0.42857142857142855,
+          "recall": 0.25,
+          "f1": 0.3157894736842105,
+          "tp": 3,
+          "fp": 4,
+          "fn": 9
+        },
+        "person": {
+          "AP50": 0.8146991622239148,
+          "AP50_95": 0.6008606611135568,
+          "num_gt": 34
+        }
+      },
+      "num_gt": {
+        "striker": 10,
+        "non_striker": 0,
+        "umpire": 12,
+        "wicketkeeper": 0,
+        "other": 12,
+        "person": 34
+      },
+      "mAP50": 0.41041961338991045,
+      "mAP50_95": 0.3242456388495993,
+      "person_AP50": 0.8146991622239148,
+      "person_AP50_95": 0.6008606611135568,
+      "role_confusion": [
+        [
+          1,
+          7,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          3
+        ]
+      ]
+    },
+    "geometry prior + constraints only (ablation)": {
+      "per_class": {
+        "striker": {
+          "AP50": 0.0,
+          "AP50_95": 0.0,
+          "num_gt": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 10
+        },
+        "non_striker": {
+          "AP50": NaN,
+          "AP50_95": NaN,
+          "num_gt": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "umpire": {
+          "AP50": 0.0,
+          "AP50_95": 0.0,
+          "num_gt": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12
+        },
+        "wicketkeeper": {
+          "AP50": NaN,
+          "AP50_95": NaN,
+          "num_gt": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "other": {
+          "AP50": 0.10447251621713896,
+          "AP50_95": 0.043121783442712086,
+          "num_gt": 12,
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1": 0.28571428571428575,
+          "tp": 6,
+          "fp": 24,
+          "fn": 6
+        },
+        "person": {
+          "AP50": 0.8187094571526117,
+          "AP50_95": 0.58867501651643,
+          "num_gt": 34
+        }
+      },
+      "num_gt": {
+        "striker": 10,
+        "non_striker": 0,
+        "umpire": 12,
+        "wicketkeeper": 0,
+        "other": 12,
+        "person": 34
+      },
+      "mAP50": 0.03482417207237965,
+      "mAP50_95": 0.014373927814237361,
+      "person_AP50": 0.8187094571526117,
+      "person_AP50_95": 0.58867501651643,
+      "role_confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "split": "test",
+  "num_videos": 10,
+  "weights_dir": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights",
+  "activity": {
+    "window_level": {
+      "model": {
+        "full": {
+          "classes": [
+            "no_event",
+            "normal",
+            "wide",
+            "leg_bye",
+            "boundary"
+          ],
+          "per_class": {
+            "no_event": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "normal": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334,
+              "support": 7
+            },
+            "wide": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75,
+              "support": 3
+            },
+            "leg_bye": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "boundary": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "macro_f1": 0.7916666666666667,
+          "macro_precision": 0.8,
+          "macro_recall": 0.8571428571428572,
+          "accuracy": 0.8,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "num_samples": 10
+        },
+        "target": {
+          "classes": [
+            "wide",
+            "leg_bye",
+            "boundary",
+            "other_event"
+          ],
+          "per_class": {
+            "wide": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75,
+              "support": 3
+            },
+            "leg_bye": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "boundary": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "other_event": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334,
+              "support": 7
+            }
+          },
+          "macro_f1": 0.7916666666666667,
+          "macro_precision": 0.8,
+          "macro_recall": 0.8571428571428572,
+          "accuracy": 0.8,
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              5
+            ]
+          ],
+          "num_samples": 10
+        }
+      },
+      "rule_baseline_B0": {
+        "full": {
+          "classes": [
+            "no_event",
+            "normal",
+            "wide",
+            "leg_bye",
+            "boundary"
+          ],
+          "per_class": {
+            "no_event": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "normal": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7
+            },
+            "wide": {
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "f1": 0.4,
+              "support": 3
+            },
+            "leg_bye": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "boundary": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "macro_f1": 0.2,
+          "macro_precision": 0.25,
+          "macro_recall": 0.16666666666666666,
+          "accuracy": 0.1,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "num_samples": 10
+        },
+        "target": {
+          "classes": [
+            "wide",
+            "leg_bye",
+            "boundary",
+            "other_event"
+          ],
+          "per_class": {
+            "wide": {
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "f1": 0.4,
+              "support": 3
+            },
+            "leg_bye": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "boundary": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "other_event": {
+              "precision": 0.75,
+              "recall": 0.8571428571428571,
+              "f1": 0.8,
+              "support": 7
+            }
+          },
+          "macro_f1": 0.6000000000000001,
+          "macro_precision": 0.625,
+          "macro_recall": 0.5952380952380952,
+          "accuracy": 0.7,
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              6
+            ]
+          ],
+          "num_samples": 10
+        }
+      }
+    },
+    "clip_level": {
+      "full": {
+        "classes": [
+          "no_event",
+          "normal",
+          "wide",
+          "leg_bye",
+          "boundary"
+        ],
+        "per_class": {
+          "no_event": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "normal": {
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "f1": 0.8333333333333334,
+            "support": 7
+          },
+          "wide": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "support": 3
+          },
+          "leg_bye": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "boundary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "macro_f1": 0.7916666666666667,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8571428571428572,
+        "accuracy": 0.8,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "num_samples": 10
+      },
+      "target": {
+        "classes": [
+          "wide",
+          "leg_bye",
+          "boundary",
+          "other_event"
+        ],
+        "per_class": {
+          "wide": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "support": 3
+          },
+          "leg_bye": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "boundary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "other_event": {
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "f1": 0.8333333333333334,
+            "support": 7
+          }
+        },
+        "macro_f1": 0.7916666666666667,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8571428571428572,
+        "accuracy": 0.8,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            5
+          ]
+        ],
+        "num_samples": 10
+      },
+      "per_video": {
+        "kg_lbw_train_lbw13": [
+          "normal",
+          "normal"
+        ],
+        "kg_lbw_train_lbw17": [
+          "normal",
+          "normal"
+        ],
+        "kg_lbw_train_lbw6": [
+          "normal",
+          "normal"
+        ],
+        "kg_noballs_test_noballs8": [
+          "normal",
+          "wide"
+        ],
+        "kg_noballs_test_noballs9": [
+          "normal",
+          "wide"
+        ],
+        "kg_noballs_train_noballs2": [
+          "normal",
+          "normal"
+        ],
+        "kg_noballs_train_noballs5": [
+          "normal",
+          "normal"
+        ],
+        "kg_wideballs_test_w16": [
+          "wide",
+          "wide"
+        ],
+        "kg_wideballs_train_v12": [
+          "wide",
+          "wide"
+        ],
+        "kg_wideballs_train_w4": [
+          "wide",
+          "wide"
+        ]
+      }
+    },
+    "frame_level": {
+      "full": {
+        "classes": [
+          "no_event",
+          "normal",
+          "wide",
+          "leg_bye",
+          "boundary"
+        ],
+        "per_class": {
+          "no_event": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "normal": {
+            "precision": 1.0,
+            "recall": 0.5482954545454546,
+            "f1": 0.708256880733945,
+            "support": 352
+          },
+          "wide": {
+            "precision": 0.5533707865168539,
+            "recall": 1.0,
+            "f1": 0.7124773960216998,
+            "support": 197
+          },
+          "leg_bye": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "boundary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "macro_f1": 0.7103671383778224,
+        "macro_precision": 0.776685393258427,
+        "macro_recall": 0.7741477272727273,
+        "accuracy": 0.7103825136612022,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            193,
+            159,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            197,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "num_samples": 549
+      },
+      "target": {
+        "classes": [
+          "wide",
+          "leg_bye",
+          "boundary",
+          "other_event"
+        ],
+        "per_class": {
+          "wide": {
+            "precision": 0.5533707865168539,
+            "recall": 1.0,
+            "f1": 0.7124773960216998,
+            "support": 197
+          },
+          "leg_bye": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "boundary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "other_event": {
+            "precision": 1.0,
+            "recall": 0.5482954545454546,
+            "f1": 0.708256880733945,
+            "support": 352
+          }
+        },
+        "macro_f1": 0.7103671383778224,
+        "macro_precision": 0.776685393258427,
+        "macro_recall": 0.7741477272727273,
+        "accuracy": 0.7103825136612022,
+        "confusion_matrix": [
+          [
+            197,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            159,
+            0,
+            0,
+            193
+          ]
+        ],
+        "num_samples": 549
+      }
+    }
+  },
+  "models": {
+    "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+    "roles": "RoleNet + pitch geometry",
+    "activity": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.78 cues=0.00 audio=0.21"
+  },
+  "detection": {
+    "per_class": {
+      "striker": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "non_striker": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "umpire": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "wicketkeeper": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "other": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "person": {
+        "AP50": NaN,
+        "AP50_95": NaN,
+        "num_gt": 0
+      }
+    },
+    "num_gt": {},
+    "mAP50": NaN,
+    "mAP50_95": NaN,
+    "person_AP50": NaN,
+    "person_AP50_95": NaN,
+    "role_confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "tracking": {
+    "clear_mot": {},
+    "per_video": {},
+    "stability": {
+      "num_tracks": 6.9,
+      "tracks_per_100_frames": 14.580999999999998,
+      "mean_track_length": 31.815530303030307,
+      "median_track_length": 31.55,
+      "short_tracks_lt10": 1.7,
+      "mean_gaps_per_track": 0.19727272727272727,
+      "mean_role_purity": 0.8619034492059017,
+      "role_switches_per_track": 0.7515151515151515
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+ "split": "test",
+ "n": 15,
+ "gt_counts": {
+  "normal": 8,
+  "wide": 4,
+  "boundary": 3
+ },
+ "accuracy": 0.7333333333333333,
+ "macro_f1": 0.7286324786324786,
+ "report": {
+  "boundary": {
+   "precision": 0.6,
+   "recall": 1.0,
+   "f1-score": 0.75,
+   "support": 3.0
+  },
+  "normal": {
+   "precision": 1.0,
+   "recall": 0.625,
+   "f1-score": 0.7692307692307693,
+   "support": 8.0
+  },
+  "wide": {
+   "precision": 0.6,
+   "recall": 0.75,
+   "f1-score": 0.6666666666666666,
+   "support": 4.0
+  },
+  "accuracy": 0.7333333333333333,
+  "macro avg": {
+   "precision": 0.7333333333333334,
+   "recall": 0.7916666666666666,
+   "f1-score": 0.7286324786324786,
+   "support": 15.0
+  },
+  "weighted avg": {
+   "precision": 0.8133333333333334,
+   "recall": 0.7333333333333333,
+   "f1-score": 0.738034188034188,
+   "support": 15.0
+  }
+ },
+ "per_video": {
+  "kg_lbw_train_lbw13": [
+   "normal",
+   "normal",
+   0.857
+  ],
+  "kg_lbw_train_lbw17": [
+   "normal",
+   "normal",
+   0.859
+  ],
+  "kg_lbw_train_lbw6": [
+   "normal",
+   "normal",
+   0.868
+  ],
+  "kg_noballs_test_noballs8": [
+   "normal",
+   "wide",
+   0.918
+  ],
+  "kg_noballs_test_noballs9": [
+   "normal",
+   "wide",
+   0.917
+  ],
+  "kg_noballs_train_noballs2": [
+   "normal",
+   "normal",
+   0.863
+  ],
+  "kg_noballs_train_noballs5": [
+   "normal",
+   "normal",
+   0.819
+  ],
+  "kg_wideballs_test_w16": [
+   "wide",
+   "wide",
+   0.916
+  ],
+  "kg_wideballs_train_v12": [
+   "wide",
+   "wide",
+   0.917
+  ],
+  "kg_wideballs_train_w4": [
+   "wide",
+   "wide",
+   0.916
+  ],
+  "commons_club_buckhurst_hill_cc_v_upminster_cc_at_buckhurst_hill_essex_006_boundary": [
+   "boundary",
+   "boundary",
+   0.857
+  ],
+  "commons_club_buckhurst_hill_cc_v_upminster_cc_at_buckhurst_hill_essex_023_boundary": [
+   "boundary",
+   "boundary",
+   0.931
+  ],
+  "commons_club_high_beach_cc_v_woodford_wells_cc_at_high_beach_essex_england_off_driv_boundary": [
+   "boundary",
+   "boundary",
+   0.84
+  ],
+  "commons_club_north_middlesex_cc_v_tetherdown_trundlers_cc_at_crouch_end_haringey_lo_wide": [
+   "wide",
+   "boundary",
+   0.969
+  ],
+  "commons_gilchrist_mcg_normal": [
+   "normal",
+   "boundary",
+   0.893
+  ]
+ },
+ "kaggle": {
+  "n": 10,
+  "accuracy": 0.8,
+  "macro_f1": 0.7916666666666667
+ },
+ "commons": {
+  "n": 5,
+  "accuracy": 0.6,
+  "macro_f1": 0.25
+ }
+}

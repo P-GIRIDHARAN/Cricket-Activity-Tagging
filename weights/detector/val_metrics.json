@@ -1,0 +1,1 @@
+﻿{"source": "runs/real_detector/rf_dsr_person_stage1 (stage 2 not run)", "data": "Roboflow + DeepSportradar real frames", "val_mAP50": 0.938, "val_mAP50_95": 0.649}

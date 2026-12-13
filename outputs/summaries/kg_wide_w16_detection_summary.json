@@ -1,0 +1,93 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\test\\Wide Balls\\w16.mp4",
+  "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+  "role_classifier": "RoleNet + pitch geometry",
+  "num_frames": 109,
+  "num_scene_cuts": 0,
+  "num_tracks": 5,
+  "mean_track_length_frames": 107.8,
+  "per_role": {
+    "Striker": {
+      "detections": 10,
+      "mean_det_confidence": 0.3906,
+      "tracks_dominant": 0
+    },
+    "Non-Striker": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Umpire": {
+      "detections": 185,
+      "mean_det_confidence": 0.7429,
+      "tracks_dominant": 2
+    },
+    "Wicketkeeper": {
+      "detections": 99,
+      "mean_det_confidence": 0.3392,
+      "tracks_dominant": 1
+    },
+    "Other Person": {
+      "detections": 245,
+      "mean_det_confidence": 0.5306,
+      "tracks_dominant": 2
+    }
+  },
+  "tracks": [
+    {
+      "track_id": 1,
+      "dominant_role": "Umpire",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 108,
+      "num_frames": 109,
+      "duration_s": 3.62,
+      "mean_role_confidence": 0.945
+    },
+    {
+      "track_id": 2,
+      "dominant_role": "Umpire",
+      "role_purity": 0.6697,
+      "num_role_changes_frames": 36,
+      "first_frame": 0,
+      "last_frame": 108,
+      "num_frames": 109,
+      "duration_s": 3.62,
+      "mean_role_confidence": 0.5982
+    },
+    {
+      "track_id": 3,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 108,
+      "num_frames": 109,
+      "duration_s": 3.62,
+      "mean_role_confidence": 0.6861
+    },
+    {
+      "track_id": 4,
+      "dominant_role": "Other Person",
+      "role_purity": 0.8899,
+      "num_role_changes_frames": 12,
+      "first_frame": 0,
+      "last_frame": 108,
+      "num_frames": 109,
+      "duration_s": 3.62,
+      "mean_role_confidence": 0.6127
+    },
+    {
+      "track_id": 5,
+      "dominant_role": "Wicketkeeper",
+      "role_purity": 0.9612,
+      "num_role_changes_frames": 4,
+      "first_frame": 0,
+      "last_frame": 108,
+      "num_frames": 103,
+      "duration_s": 3.42,
+      "mean_role_confidence": 0.5366
+    }
+  ]
+}

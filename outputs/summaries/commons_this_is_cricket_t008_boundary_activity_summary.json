@@ -1,0 +1,26 @@
+{
+  "video": "data\\commons\\clips\\commons_this_is_cricket_t008_boundary.mp4",
+  "activity_source": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.93 cues=0.05 audio=0.02",
+  "clip_prediction": {
+    "label": "Wide",
+    "confidence": 0.9944
+  },
+  "num_events": 1,
+  "events": [
+    {
+      "label": "Wide",
+      "start_frame": 0,
+      "end_frame": 62,
+      "confidence": 0.9944,
+      "peak_confidence": 0.9944,
+      "start_time": 0.0,
+      "end_time": 2.48
+    }
+  ],
+  "frames_per_label": {
+    "Wide": 63
+  },
+  "seconds_per_label": {
+    "Wide": 2.52
+  }
+}

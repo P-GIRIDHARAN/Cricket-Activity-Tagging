@@ -1,0 +1,26 @@
+{
+  "video": "data\\commons\\clips\\commons_gilchrist_mcg_normal.mp4",
+  "activity_source": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.91 cues=0.09 audio=0.00 (no audio track)",
+  "clip_prediction": {
+    "label": "Wide",
+    "confidence": 0.8875
+  },
+  "num_events": 1,
+  "events": [
+    {
+      "label": "Wide",
+      "start_frame": 0,
+      "end_frame": 395,
+      "confidence": 0.8875,
+      "peak_confidence": 0.9942,
+      "start_time": 0.0,
+      "end_time": 16.458
+    }
+  ],
+  "frames_per_label": {
+    "Wide": 396
+  },
+  "seconds_per_label": {
+    "Wide": 16.5
+  }
+}

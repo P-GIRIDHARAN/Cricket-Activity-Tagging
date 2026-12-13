@@ -1,0 +1,104 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\commons\\clips\\commons_buderim_2016_t00349_normal.mp4",
+  "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+  "role_classifier": "RoleNet + pitch geometry",
+  "num_frames": 199,
+  "num_scene_cuts": 0,
+  "num_tracks": 6,
+  "mean_track_length_frames": 196.0,
+  "per_role": {
+    "Striker": {
+      "detections": 178,
+      "mean_det_confidence": 0.3493,
+      "tracks_dominant": 1
+    },
+    "Non-Striker": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Umpire": {
+      "detections": 204,
+      "mean_det_confidence": 0.7334,
+      "tracks_dominant": 1
+    },
+    "Wicketkeeper": {
+      "detections": 196,
+      "mean_det_confidence": 0.5203,
+      "tracks_dominant": 0
+    },
+    "Other Person": {
+      "detections": 598,
+      "mean_det_confidence": 0.3782,
+      "tracks_dominant": 4
+    }
+  },
+  "tracks": [
+    {
+      "track_id": 1,
+      "dominant_role": "Other Person",
+      "role_purity": 0.5779,
+      "num_role_changes_frames": 84,
+      "first_frame": 0,
+      "last_frame": 198,
+      "num_frames": 199,
+      "duration_s": 7.96,
+      "mean_role_confidence": 0.4581
+    },
+    {
+      "track_id": 2,
+      "dominant_role": "Umpire",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 198,
+      "num_frames": 199,
+      "duration_s": 7.96,
+      "mean_role_confidence": 0.8552
+    },
+    {
+      "track_id": 3,
+      "dominant_role": "Other Person",
+      "role_purity": 0.6834,
+      "num_role_changes_frames": 63,
+      "first_frame": 0,
+      "last_frame": 198,
+      "num_frames": 199,
+      "duration_s": 7.96,
+      "mean_role_confidence": 0.4977
+    },
+    {
+      "track_id": 4,
+      "dominant_role": "Other Person",
+      "role_purity": 0.7688,
+      "num_role_changes_frames": 46,
+      "first_frame": 0,
+      "last_frame": 198,
+      "num_frames": 199,
+      "duration_s": 7.96,
+      "mean_role_confidence": 0.45
+    },
+    {
+      "track_id": 5,
+      "dominant_role": "Other Person",
+      "role_purity": 0.8593,
+      "num_role_changes_frames": 28,
+      "first_frame": 0,
+      "last_frame": 198,
+      "num_frames": 199,
+      "duration_s": 7.96,
+      "mean_role_confidence": 0.5626
+    },
+    {
+      "track_id": 6,
+      "dominant_role": "Striker",
+      "role_purity": 0.7293,
+      "num_role_changes_frames": 49,
+      "first_frame": 18,
+      "last_frame": 198,
+      "num_frames": 181,
+      "duration_s": 7.24,
+      "mean_role_confidence": 0.4204
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\train\\Wide Balls\\v12.mp4",
+  "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+  "role_classifier": "RoleNet + pitch geometry",
+  "num_frames": 47,
+  "num_scene_cuts": 0,
+  "num_tracks": 4,
+  "mean_track_length_frames": 27.75,
+  "per_role": {
+    "Striker": {
+      "detections": 40,
+      "mean_det_confidence": 0.5642,
+      "tracks_dominant": 1
+    },
+    "Non-Striker": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Umpire": {
+      "detections": 23,
+      "mean_det_confidence": 0.5386,
+      "tracks_dominant": 1
+    },
+    "Wicketkeeper": {
+      "detections": 3,
+      "mean_det_confidence": 0.3234,
+      "tracks_dominant": 0
+    },
+    "Other Person": {
+      "detections": 45,
+      "mean_det_confidence": 0.4713,
+      "tracks_dominant": 2
+    }
+  },
+  "tracks": [
+    {
+      "track_id": 1,
+      "dominant_role": "Other Person",
+      "role_purity": 0.6667,
+      "num_role_changes_frames": 8,
+      "first_frame": 0,
+      "last_frame": 23,
+      "num_frames": 24,
+      "duration_s": 0.8,
+      "mean_role_confidence": 0.5142
+    },
+    {
+      "track_id": 2,
+      "dominant_role": "Umpire",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 14,
+      "num_frames": 15,
+      "duration_s": 0.5,
+      "mean_role_confidence": 0.7665
+    },
+    {
+      "track_id": 3,
+      "dominant_role": "Other Person",
+      "role_purity": 0.88,
+      "num_role_changes_frames": 3,
+      "first_frame": 0,
+      "last_frame": 24,
+      "num_frames": 25,
+      "duration_s": 0.83,
+      "mean_role_confidence": 0.4925
+    },
+    {
+      "track_id": 4,
+      "dominant_role": "Striker",
+      "role_purity": 0.8511,
+      "num_role_changes_frames": 7,
+      "first_frame": 0,
+      "last_frame": 46,
+      "num_frames": 47,
+      "duration_s": 1.57,
+      "mean_role_confidence": 0.6712
+    }
+  ]
+}

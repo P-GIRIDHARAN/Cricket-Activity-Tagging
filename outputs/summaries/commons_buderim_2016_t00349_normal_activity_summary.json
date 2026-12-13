@@ -1,0 +1,26 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\commons\\clips\\commons_buderim_2016_t00349_normal.mp4",
+  "activity_source": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.83 cues=0.01 audio=0.16",
+  "clip_prediction": {
+    "label": "Normal Delivery",
+    "confidence": 0.9914
+  },
+  "num_events": 1,
+  "events": [
+    {
+      "label": "Normal Delivery",
+      "start_frame": 0,
+      "end_frame": 198,
+      "confidence": 0.9914,
+      "peak_confidence": 0.9957,
+      "start_time": 0.0,
+      "end_time": 7.92
+    }
+  ],
+  "frames_per_label": {
+    "Normal Delivery": 199
+  },
+  "seconds_per_label": {
+    "Normal Delivery": 7.96
+  }
+}

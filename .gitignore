@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# data (raw footage is never committed; see docs/datasets.md)
+data/raw/
+data/processed/
+data/cache/
+data/kaggle/
+data/roboflow/
+data/commons/
+runs/
+yolo11*.pt
+
+# the released weights (a few MB each) ARE committed under weights/; other checkpoints are not
+*.pt
+!weights/**/*.pt
+
+# large intermediate outputs
+outputs/eval/**/*.json.gz
+outputs/tmp/
+data/real_detector.yaml
+data/dsr/
+data/roles_real/
+outputs/eval_real/deepsportradar/predictions/
+
+# generated combined activity set (copies of cached features)
+data/combined/
+data/combined_tmp/
+
+# assessment brief (not ours to redistribute)
+edgefleet_ai_test_kit.pdf

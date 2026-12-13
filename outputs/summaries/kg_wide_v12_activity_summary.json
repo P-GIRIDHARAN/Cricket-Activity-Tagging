@@ -1,0 +1,26 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\train\\Wide Balls\\v12.mp4",
+  "activity_source": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.92 cues=0.08 audio=0.00 (no audio track)",
+  "clip_prediction": {
+    "label": "Wide",
+    "confidence": 0.9929
+  },
+  "num_events": 1,
+  "events": [
+    {
+      "label": "Wide",
+      "start_frame": 0,
+      "end_frame": 46,
+      "confidence": 0.9929,
+      "peak_confidence": 0.9929,
+      "start_time": 0.0,
+      "end_time": 1.533
+    }
+  ],
+  "frames_per_label": {
+    "Wide": 47
+  },
+  "seconds_per_label": {
+    "Wide": 1.57
+  }
+}

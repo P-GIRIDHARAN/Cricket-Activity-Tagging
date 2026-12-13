@@ -1,0 +1,14 @@
+track_id,dominant_role,role_purity,num_role_changes_frames,first_frame,last_frame,num_frames,duration_s,mean_role_confidence
+1,Striker,0.7429,18,0,69,70,2.92,0.6283
+2,Other Person,0.992,2,0,250,251,10.46,0.6882
+3,Other Person,0.7925,11,0,52,53,2.21,0.4609
+6,Other Person,1.0,0,53,73,20,0.83,0.5999
+12,Other Person,0.6744,56,72,250,172,7.17,0.7091
+14,Other Person,1.0,0,75,98,18,0.75,0.7458
+16,Other Person,0.5385,132,100,389,286,11.92,0.7185
+18,Other Person,0.75,3,211,223,12,0.5,0.5691
+19,Other Person,1.0,0,252,385,133,5.54,0.7401
+20,Other Person,1.0,0,252,395,144,6.0,0.857
+21,Other Person,1.0,0,258,274,11,0.46,0.7772
+25,Other Person,1.0,0,295,300,6,0.25,0.9136
+31,Other Person,1.0,0,391,395,5,0.21,0.678

@@ -1,0 +1,20 @@
+# Manifest of raw footage. scripts/download_data.py refuses entries without a license field.
+# Only add footage you are permitted to use (open licence, dataset terms, or written permission).
+# Every clip belongs to a match_id: splits are made per match so frames of one match never leak
+# across train/val/test.
+#
+# Fields:
+#   video_id    unique id, used as the file stem in data/raw/<video_id>.mp4
+#   match_id    grouping key for splitting
+#   url         direct HTTP(S) URL to an MP4, or "local:<path>" for a file you already have
+#   license     SPDX id or dataset-terms name (required)
+#   attribution free text shown in docs/datasets.md
+#   sha256      optional checksum
+videos:
+  # - video_id: m01_c01
+  #   match_id: m01
+  #   url: local:/path/to/your/clip.mp4
+  #   license: CC-BY-4.0
+  #   attribution: "Uploader name, title, source URL"
+  #   sha256: null
+  []

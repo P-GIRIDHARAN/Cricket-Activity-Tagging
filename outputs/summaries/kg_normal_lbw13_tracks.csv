@@ -1,0 +1,11 @@
+track_id,dominant_role,role_purity,num_role_changes_frames,first_frame,last_frame,num_frames,duration_s,mean_role_confidence
+1,Umpire,1.0,0,0,18,19,0.75,0.8346
+2,Non-Striker,0.7586,7,0,28,29,1.14,0.5371
+3,Other Person,1.0,0,0,22,22,0.86,0.605
+4,Other Person,0.66,17,0,49,50,1.96,0.5271
+5,Other Person,0.86,7,0,49,50,1.96,0.5435
+6,Other Person,1.0,0,0,20,21,0.82,0.8145
+7,Umpire,0.78,11,0,49,50,1.96,0.428
+10,Wicketkeeper,1.0,0,30,31,2,0.08,0.38
+11,Other Person,1.0,0,42,49,7,0.27,0.3961
+12,Non-Striker,1.0,0,42,45,2,0.08,0.8201

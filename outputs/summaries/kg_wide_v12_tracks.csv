@@ -1,0 +1,5 @@
+track_id,dominant_role,role_purity,num_role_changes_frames,first_frame,last_frame,num_frames,duration_s,mean_role_confidence
+1,Other Person,0.6667,8,0,23,24,0.8,0.5142
+2,Umpire,1.0,0,0,14,15,0.5,0.7665
+3,Other Person,0.88,3,0,24,25,0.83,0.4925
+4,Striker,0.8511,7,0,46,47,1.57,0.6712

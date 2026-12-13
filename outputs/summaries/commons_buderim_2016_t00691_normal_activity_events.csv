@@ -1,0 +1,2 @@
+label,start_frame,end_frame,start_time,end_time,confidence,peak_confidence
+Normal Delivery,0,199,0.0,7.96,0.9945,0.9967

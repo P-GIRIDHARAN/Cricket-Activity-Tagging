@@ -1,0 +1,19 @@
+# Trained weights. Large binaries are published as GitHub release assets, not committed.
+# After training, upload the files to a release and fill in `url` and `sha256`
+# (sha256: `python -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" <file>`).
+weights:
+  detector:
+    path: weights/detector/best.pt
+    url: null
+    sha256: null
+    train_with: scripts/train_detector.py
+  role_classifier:
+    path: weights/role_classifier/role_net.pt
+    url: null
+    sha256: null
+    train_with: scripts/train_role_classifier.py
+  activity:
+    path: weights/activity/activity_net.pt
+    url: null
+    sha256: null
+    train_with: scripts/train_activity.py

@@ -1,0 +1,126 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\train\\LBW\\lbw17.mp4",
+  "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+  "role_classifier": "RoleNet + pitch geometry",
+  "num_frames": 26,
+  "num_scene_cuts": 0,
+  "num_tracks": 8,
+  "mean_track_length_frames": 14.88,
+  "per_role": {
+    "Striker": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Non-Striker": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Umpire": {
+      "detections": 22,
+      "mean_det_confidence": 0.4891,
+      "tracks_dominant": 2
+    },
+    "Wicketkeeper": {
+      "detections": 0,
+      "mean_det_confidence": null,
+      "tracks_dominant": 0
+    },
+    "Other Person": {
+      "detections": 97,
+      "mean_det_confidence": 0.6262,
+      "tracks_dominant": 6
+    }
+  },
+  "tracks": [
+    {
+      "track_id": 1,
+      "dominant_role": "Umpire",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 18,
+      "num_frames": 19,
+      "duration_s": 0.73,
+      "mean_role_confidence": 0.5767
+    },
+    {
+      "track_id": 2,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 22,
+      "num_frames": 23,
+      "duration_s": 0.89,
+      "mean_role_confidence": 0.6552
+    },
+    {
+      "track_id": 3,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 19,
+      "num_frames": 20,
+      "duration_s": 0.77,
+      "mean_role_confidence": 0.9033
+    },
+    {
+      "track_id": 4,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 24,
+      "num_frames": 25,
+      "duration_s": 0.96,
+      "mean_role_confidence": 0.8308
+    },
+    {
+      "track_id": 5,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 0,
+      "last_frame": 21,
+      "num_frames": 22,
+      "duration_s": 0.85,
+      "mean_role_confidence": 0.7535
+    },
+    {
+      "track_id": 6,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 11,
+      "last_frame": 13,
+      "num_frames": 3,
+      "duration_s": 0.12,
+      "mean_role_confidence": 0.9035
+    },
+    {
+      "track_id": 7,
+      "dominant_role": "Umpire",
+      "role_purity": 0.6,
+      "num_role_changes_frames": 2,
+      "first_frame": 21,
+      "last_frame": 25,
+      "num_frames": 5,
+      "duration_s": 0.19,
+      "mean_role_confidence": 0.566
+    },
+    {
+      "track_id": 8,
+      "dominant_role": "Other Person",
+      "role_purity": 1.0,
+      "num_role_changes_frames": 0,
+      "first_frame": 24,
+      "last_frame": 25,
+      "num_frames": 2,
+      "duration_s": 0.08,
+      "mean_role_confidence": 0.7352
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Fine-tuning YOLO11 as a single-class cricket "person" detector.
+# Dataset YAML is produced by scripts/prepare_dataset.py.
+data: data/processed/detector/data.yaml
+base_weights: yolo11s.pt          # COCO-pretrained starting point; the released detector uses yolo11n.pt (CPU), see scripts/run_real_pipeline.py
+epochs: 80
+imgsz: 960
+batch: 16
+patience: 20
+lr0: 0.003
+optimizer: AdamW
+cos_lr: true
+freeze: 10                        # freeze the backbone for the first stage (transfer learning on small data)
+unfreeze_epochs: 30               # second stage: unfreeze everything for this many epochs (0 disables)
+mosaic: 0.5
+close_mosaic: 10
+hsv_h: 0.01
+fliplr: 0.5                       # horizontal flip is safe for person boxes (role labels are not used here)
+degrees: 0.0
+scale: 0.4
+project: runs/detector
+name: cricket_person
+seed: 42
+workers: 4
+device: auto
+export_to: weights/detector/best.pt

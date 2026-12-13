@@ -1,0 +1,26 @@
+{
+  "video": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\train\\LBW\\lbw13 .mp4",
+  "activity_source": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.84 cues=0.01 audio=0.15",
+  "clip_prediction": {
+    "label": "Normal Delivery",
+    "confidence": 0.9976
+  },
+  "num_events": 1,
+  "events": [
+    {
+      "label": "Normal Delivery",
+      "start_frame": 0,
+      "end_frame": 49,
+      "confidence": 0.9976,
+      "peak_confidence": 0.9976,
+      "start_time": 0.0,
+      "end_time": 1.922
+    }
+  ],
+  "frames_per_label": {
+    "Normal Delivery": 50
+  },
+  "seconds_per_label": {
+    "Normal Delivery": 1.96
+  }
+}

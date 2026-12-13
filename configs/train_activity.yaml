@@ -1,0 +1,25 @@
+# Temporal activity classifier: frozen MobileNetV3 frame embeddings + perception cue features
+# -> projection -> 2-layer BiGRU -> attention pooling -> 5 classes.
+features_dir: data/cache/activity_features   # produced by scripts/extract_activity_features.py
+splits: data/splits.json
+classes: [no_event, normal, wide, leg_bye, boundary]
+seq_len: 32                     # must match configs/default.yaml activity.seq_len
+hidden: 128
+layers: 2
+dropout: 0.3
+epochs: 60
+batch_size: 32
+lr: 0.001
+weight_decay: 0.0005
+label_smoothing: 0.05
+windows_per_event: 12           # jittered windows sampled around each labelled event per epoch
+background_windows_per_video: 6
+min_event_overlap: 0.5          # fraction of the event that a positive window must contain
+feature_noise: 0.05             # Gaussian noise augmentation on normalised features
+cue_dropout: 0.15
+visual_dropout: 0.5             # drop the whole visual stream for 50% of samples (forces use of cues/audio)
+modality_dropout: 0.2           # additionally drop one random stream for 20% of samples
+patience: 12
+seed: 42
+device: auto
+export_to: weights/activity/activity_net.pt

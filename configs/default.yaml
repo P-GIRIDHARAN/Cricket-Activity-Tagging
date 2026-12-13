@@ -1,0 +1,71 @@
+# Inference pipeline configuration (used by src/inference.py and all training/eval scripts).
+# Paths are relative to the repository root unless absolute.
+
+weights_dir: weights
+
+detector:
+  weights: detector/best.pt        # relative to weights_dir; YOLO11n fine-tuned on real role-labelled cricket images
+  fallback_weights: yolo11n.pt     # COCO-pretrained, used (with a warning) only if fine-tuned weights are missing
+  person_class_ids: [0]            # class 0 is "person" in both the fine-tuned model and COCO
+  conf: 0.15                       # low threshold: ByteTrack recovers low-score boxes in its 2nd association
+  iou: 0.6
+  imgsz: 640                       # training resolution of the released detector
+  min_box_height_frac: 0.025       # drop boxes shorter than 2.5% of frame height (crowd / noise)
+  device: auto                     # auto | cpu | cuda | cuda:0 | mps
+
+tracker:
+  track_high_thresh: 0.45          # 1st-stage association / new-track threshold
+  track_low_thresh: 0.10           # 2nd-stage (low-score) association threshold
+  new_track_thresh: 0.50
+  match_thresh: 0.80               # max (1 - IoU*score) cost in 1st stage
+  second_match_thresh: 0.50
+  unconfirmed_match_thresh: 0.70
+  track_buffer: 30                 # frames a lost track is kept (scaled by fps/30)
+  min_box_area: 40
+  scene_cut:
+    enabled: true
+    threshold: 0.45                # Bhattacharyya distance between HSV histograms of consecutive frames
+    min_gap: 5                     # minimum frames between two cuts
+
+roles:
+  weights: role_classifier/role_net.pt
+  striker_end: top                 # broadcast "behind the bowler" camera: striker is at the far (top) end
+  fusion:
+    appearance_weight: 1.0         # exponent on CNN probabilities (log-linear fusion)
+    geometry_weight: 0.6           # exponent on pitch-geometry prior
+  smoothing:
+    ema_alpha: 0.25                # per-track EMA on fused log-probabilities
+    stickiness: 0.35               # bonus (log space) for keeping the previous role
+  capacities:                      # max instances per frame; "other" is unlimited
+    striker: 1
+    non_striker: 1
+    wicketkeeper: 1
+    umpire: 2
+  pitch:
+    hsv_low: [8, 25, 110]          # tan/brown pitch strip
+    hsv_high: [32, 170, 255]
+    min_area_frac: 0.004
+    max_area_frac: 0.25
+    min_elongation: 2.0
+    ema: 0.3
+
+activity:
+  weights: activity/activity_net.pt
+  feature_stride: 2                # encode every 2nd source frame
+  seq_len: 32                      # model window = seq_len * feature_stride source frames (~2.6 s @ 25 fps)
+  window_step: 4                   # windows start every 4 feature steps
+  min_segment_frames: 12
+  smoothing_frames: 9              # median filter on per-frame labels
+  enter_threshold: 0.55            # hysteresis for entering an event segment
+  exit_threshold: 0.40
+  use_rule_fallback: true          # rule-based baseline if no trained activity model is found
+
+visualization:
+  draw_legend: true
+  draw_trails: false
+  box_thickness: 2
+  font_scale: 0.5
+  reencode_h264: true              # re-encode with ffmpeg (if on PATH) so the MP4 plays in browsers/GitHub
+
+export:
+  json_indent: 1

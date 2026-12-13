@@ -1,0 +1,55 @@
+{
+  "val_macro_f1": 0.7161133440203207,
+  "test_report": {
+    "no_signal": {
+      "precision": 0.42857142857142855,
+      "recall": 1.0,
+      "f1-score": 0.6,
+      "support": 6.0
+    },
+    "wide": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 24.0
+    },
+    "six": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 20.0
+    },
+    "no_ball": {
+      "precision": 0.9375,
+      "recall": 0.9375,
+      "f1-score": 0.9375,
+      "support": 32.0
+    },
+    "out": {
+      "precision": 1.0,
+      "recall": 0.36363636363636365,
+      "f1-score": 0.5333333333333333,
+      "support": 22.0
+    },
+    "accuracy": 0.8269230769230769,
+    "macro avg": {
+      "precision": 0.8132142857142857,
+      "recall": 0.8402272727272727,
+      "f1-score": 0.7719444444444444,
+      "support": 104.0
+    },
+    "weighted avg": {
+      "precision": 0.8824175824175824,
+      "recall": 0.8269230769230769,
+      "f1-score": 0.8141025641025641,
+      "support": 104.0
+    }
+  },
+  "num_images": 702,
+  "near_duplicates_grouped": 420,
+  "split_sizes": {
+    "train": 492,
+    "val": 106,
+    "test": 104
+  }
+}

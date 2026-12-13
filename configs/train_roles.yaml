@@ -1,0 +1,17 @@
+# Role classifier: MobileNetV3-Small crop encoder + pitch-geometry features -> 5 roles.
+data_dir: data/processed/roles          # produced by scripts/prepare_dataset.py
+crop_size: [160, 96]                     # (height, width)
+pretrained: true                         # ImageNet initialisation of the crop encoder
+epochs: 30
+batch_size: 64
+lr: 0.0005
+backbone_lr_mult: 0.2
+weight_decay: 0.0001
+label_smoothing: 0.05
+class_balanced_sampling: true
+geometry_dropout: 0.2                    # randomly zero geometry features so the CNN learns visual cues too
+patience: 8
+seed: 42
+num_workers: 2
+device: auto
+export_to: weights/role_classifier/role_net.pt

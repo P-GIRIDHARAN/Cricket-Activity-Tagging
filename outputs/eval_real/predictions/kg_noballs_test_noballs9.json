@@ -1,0 +1,3397 @@
+{
+ "schema_version": "1.0",
+ "video": {
+  "path": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\data\\raw\\kaggle_deliveries\\Dataset\\test\\No Balls\\noballs9.mp4",
+  "fps": 30.21023009435524,
+  "width": 1920,
+  "height": 1080,
+  "num_frames": 73,
+  "audio_present": true
+ },
+ "models": {
+  "detector": "C:\\Users\\pgiri\\Downloads\\EdgeFleetAI\\weights\\detector\\best.pt",
+  "roles": "RoleNet + pitch geometry",
+  "activity": "ActivityNet (visual + cues + audio, modality attention -> BiGRU); mean modality weights visual=0.79 cues=0.01 audio=0.21"
+ },
+ "clip_prediction": {
+  "label": "Wide",
+  "confidence": 0.9166
+ },
+ "events": [
+  {
+   "label": "Wide",
+   "start_frame": 0,
+   "end_frame": 72,
+   "confidence": 0.9166,
+   "peak_confidence": 0.9172,
+   "start_time": 0.0,
+   "end_time": 2.383
+  }
+ ],
+ "frames": [
+  {
+   "frame_index": 0,
+   "timestamp": 0.0,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      950.8,
+      587.1,
+      1090.9,
+      916.7
+     ],
+     "role": "Umpire",
+     "confidence": 0.8105,
+     "role_confidence": 0.8976,
+     "det_confidence": 0.903
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1309.1,
+      461.8,
+      1492.7,
+      818.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.2702,
+     "role_confidence": 0.3062,
+     "det_confidence": 0.8826
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      755.8,
+      520.6,
+      900.8,
+      832.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.3646,
+     "role_confidence": 0.419,
+     "det_confidence": 0.8701
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      919.9,
+      26.2,
+      1084.4,
+      394.9
+     ],
+     "role": "Striker",
+     "confidence": 0.728,
+     "role_confidence": 0.8569,
+     "det_confidence": 0.8495
+    }
+   ]
+  },
+  {
+   "frame_index": 1,
+   "timestamp": 0.0331,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      949.5,
+      589.8,
+      1088.0,
+      915.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.8022,
+     "role_confidence": 0.8914,
+     "det_confidence": 0.8999
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1313.3,
+      463.7,
+      1494.0,
+      814.5
+     ],
+     "role": "Other Person",
+     "confidence": 0.2516,
+     "role_confidence": 0.2837,
+     "det_confidence": 0.8869
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      743.9,
+      468.3,
+      906.9,
+      818.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.3412,
+     "role_confidence": 0.3904,
+     "det_confidence": 0.8741
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      918.9,
+      26.7,
+      1081.7,
+      391.9
+     ],
+     "role": "Striker",
+     "confidence": 0.7115,
+     "role_confidence": 0.8683,
+     "det_confidence": 0.8194
+    }
+   ]
+  },
+  {
+   "frame_index": 2,
+   "timestamp": 0.0662,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      949.4,
+      590.2,
+      1087.4,
+      915.1
+     ],
+     "role": "Umpire",
+     "confidence": 0.798,
+     "role_confidence": 0.8876,
+     "det_confidence": 0.8991
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1313.9,
+      464.1,
+      1494.1,
+      813.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.2411,
+     "role_confidence": 0.2718,
+     "det_confidence": 0.8871
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      741.9,
+      459.3,
+      907.7,
+      816.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.3557,
+     "role_confidence": 0.4066,
+     "det_confidence": 0.8749
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      919.1,
+      26.9,
+      1081.7,
+      391.6
+     ],
+     "role": "Striker",
+     "confidence": 0.72,
+     "role_confidence": 0.8771,
+     "det_confidence": 0.821
+    }
+   ]
+  },
+  {
+   "frame_index": 3,
+   "timestamp": 0.0993,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      950.3,
+      592.4,
+      1086.9,
+      913.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.7733,
+     "role_confidence": 0.8569,
+     "det_confidence": 0.9023
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1315.2,
+      465.1,
+      1498.7,
+      821.5
+     ],
+     "role": "Umpire",
+     "confidence": 0.4398,
+     "role_confidence": 0.4861,
+     "det_confidence": 0.9048
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      736.7,
+      444.6,
+      909.5,
+      817.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.3528,
+     "role_confidence": 0.3979,
+     "det_confidence": 0.8867
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      926.2,
+      26.4,
+      1088.5,
+      392.3
+     ],
+     "role": "Striker",
+     "confidence": 0.7098,
+     "role_confidence": 0.8964,
+     "det_confidence": 0.7918
+    }
+   ]
+  },
+  {
+   "frame_index": 4,
+   "timestamp": 0.1324,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      951.2,
+      596.1,
+      1085.9,
+      912.1
+     ],
+     "role": "Umpire",
+     "confidence": 0.7445,
+     "role_confidence": 0.8298,
+     "det_confidence": 0.8972
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1319.4,
+      467.3,
+      1501.4,
+      821.5
+     ],
+     "role": "Umpire",
+     "confidence": 0.517,
+     "role_confidence": 0.5753,
+     "det_confidence": 0.8987
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      750.9,
+      512.7,
+      894.6,
+      819.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.3214,
+     "role_confidence": 0.3862,
+     "det_confidence": 0.8322
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      931.5,
+      30.2,
+      1091.6,
+      393.8
+     ],
+     "role": "Striker",
+     "confidence": 0.7127,
+     "role_confidence": 0.8792,
+     "det_confidence": 0.8106
+    }
+   ]
+  },
+  {
+   "frame_index": 5,
+   "timestamp": 0.1655,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      951.8,
+      601.1,
+      1085.2,
+      913.1
+     ],
+     "role": "Umpire",
+     "confidence": 0.7446,
+     "role_confidence": 0.8231,
+     "det_confidence": 0.9046
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1322.4,
+      468.7,
+      1507.2,
+      830.1
+     ],
+     "role": "Umpire",
+     "confidence": 0.5509,
+     "role_confidence": 0.6219,
+     "det_confidence": 0.8859
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      755.1,
+      557.9,
+      883.2,
+      826.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.2998,
+     "role_confidence": 0.34,
+     "det_confidence": 0.8818
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      929.1,
+      38.8,
+      1086.5,
+      397.6
+     ],
+     "role": "Striker",
+     "confidence": 0.6092,
+     "role_confidence": 0.9045,
+     "det_confidence": 0.6735
+    }
+   ]
+  },
+  {
+   "frame_index": 6,
+   "timestamp": 0.1986,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      955.8,
+      611.5,
+      1084.5,
+      910.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.7073,
+     "role_confidence": 0.7821,
+     "det_confidence": 0.9044
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1323.6,
+      471.5,
+      1511.9,
+      843.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.4627,
+     "role_confidence": 0.5256,
+     "det_confidence": 0.8803
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      756.0,
+      578.5,
+      880.6,
+      835.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.2253,
+     "role_confidence": 0.255,
+     "det_confidence": 0.8834
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      928.5,
+      43.5,
+      1085.7,
+      403.1
+     ],
+     "role": "Striker",
+     "confidence": 0.739,
+     "role_confidence": 0.9068,
+     "det_confidence": 0.815
+    }
+   ]
+  },
+  {
+   "frame_index": 7,
+   "timestamp": 0.2317,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9172
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      958.4,
+      624.5,
+      1084.7,
+      914.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.6451,
+     "role_confidence": 0.7231,
+     "det_confidence": 0.8922
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1324.2,
+      477.8,
+      1514.6,
+      858.4
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2589,
+     "role_confidence": 0.2907,
+     "det_confidence": 0.8906
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      757.2,
+      589.7,
+      885.5,
+      851.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.5999,
+     "role_confidence": 0.7124,
+     "det_confidence": 0.8421
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      919.8,
+      47.3,
+      1081.1,
+      416.3
+     ],
+     "role": "Striker",
+     "confidence": 0.7646,
+     "role_confidence": 0.9295,
+     "det_confidence": 0.8226
+    }
+   ]
+  },
+  {
+   "frame_index": 8,
+   "timestamp": 0.2648,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9171
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      958.8,
+      628.8,
+      1085.3,
+      915.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.6421,
+     "role_confidence": 0.7198,
+     "det_confidence": 0.892
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1325.1,
+      480.2,
+      1514.7,
+      863.7
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3653,
+     "role_confidence": 0.4107,
+     "det_confidence": 0.8894
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      756.3,
+      592.8,
+      887.1,
+      855.9
+     ],
+     "role": "Umpire",
+     "confidence": 0.6196,
+     "role_confidence": 0.7344,
+     "det_confidence": 0.8437
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      916.9,
+      48.9,
+      1079.7,
+      421.2
+     ],
+     "role": "Striker",
+     "confidence": 0.7614,
+     "role_confidence": 0.9315,
+     "det_confidence": 0.8173
+    }
+   ]
+  },
+  {
+   "frame_index": 9,
+   "timestamp": 0.2979,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9171
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      962.7,
+      642.2,
+      1085.7,
+      915.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.562,
+     "role_confidence": 0.689,
+     "det_confidence": 0.8157
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1329.9,
+      493.4,
+      1518.4,
+      880.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3911,
+     "role_confidence": 0.4448,
+     "det_confidence": 0.8793
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      744.6,
+      581.3,
+      887.4,
+      865.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.6317,
+     "role_confidence": 0.7336,
+     "det_confidence": 0.8611
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      946.1,
+      134.7,
+      1076.4,
+      430.1
+     ],
+     "role": "Striker",
+     "confidence": 0.7746,
+     "role_confidence": 0.9127,
+     "det_confidence": 0.8487
+    }
+   ]
+  },
+  {
+   "frame_index": 10,
+   "timestamp": 0.331,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9169
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      963.4,
+      661.7,
+      1082.2,
+      918.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.5118,
+     "role_confidence": 0.7,
+     "det_confidence": 0.7311
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1339.0,
+      507.1,
+      1527.8,
+      903.6
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3874,
+     "role_confidence": 0.413,
+     "det_confidence": 0.9381
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      727.5,
+      554.9,
+      895.9,
+      891.5
+     ],
+     "role": "Umpire",
+     "confidence": 0.6079,
+     "role_confidence": 0.7042,
+     "det_confidence": 0.8633
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      922.3,
+      81.4,
+      1083.8,
+      449.8
+     ],
+     "role": "Striker",
+     "confidence": 0.7525,
+     "role_confidence": 0.9079,
+     "det_confidence": 0.8288
+    }
+   ]
+  },
+  {
+   "frame_index": 11,
+   "timestamp": 0.3641,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9169
+   },
+   "detections": [
+    {
+     "track_id": 1,
+     "bbox": [
+      965.4,
+      684.9,
+      1083.5,
+      933.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.1287,
+     "role_confidence": 0.7136,
+     "det_confidence": 0.1803
+    },
+    {
+     "track_id": 2,
+     "bbox": [
+      1354.7,
+      525.0,
+      1541.0,
+      924.5
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3646,
+     "role_confidence": 0.4033,
+     "det_confidence": 0.9041
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      712.5,
+      537.1,
+      899.4,
+      913.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.3932,
+     "role_confidence": 0.4555,
+     "det_confidence": 0.8633
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      911.3,
+      66.6,
+      1085.8,
+      467.0
+     ],
+     "role": "Striker",
+     "confidence": 0.7859,
+     "role_confidence": 0.9193,
+     "det_confidence": 0.8548
+    }
+   ]
+  },
+  {
+   "frame_index": 12,
+   "timestamp": 0.3972,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9168
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1376.5,
+      544.5,
+      1555.9,
+      937.3
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2939,
+     "role_confidence": 0.3288,
+     "det_confidence": 0.8939
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      698.5,
+      532.8,
+      892.2,
+      924.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.4562,
+     "role_confidence": 0.5344,
+     "det_confidence": 0.8537
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      904.1,
+      60.6,
+      1088.4,
+      486.8
+     ],
+     "role": "Striker",
+     "confidence": 0.7878,
+     "role_confidence": 0.9157,
+     "det_confidence": 0.8602
+    }
+   ]
+  },
+  {
+   "frame_index": 13,
+   "timestamp": 0.4303,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9168
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1404.7,
+      568.1,
+      1577.4,
+      951.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2696,
+     "role_confidence": 0.2976,
+     "det_confidence": 0.9059
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      682.0,
+      534.8,
+      877.5,
+      928.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.5741,
+     "role_confidence": 0.6486,
+     "det_confidence": 0.8851
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      903.2,
+      69.1,
+      1093.1,
+      511.2
+     ],
+     "role": "Striker",
+     "confidence": 0.5965,
+     "role_confidence": 0.8588,
+     "det_confidence": 0.6945
+    }
+   ]
+  },
+  {
+   "frame_index": 14,
+   "timestamp": 0.4634,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1415.7,
+      576.7,
+      1584.4,
+      956.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.405,
+     "role_confidence": 0.447,
+     "det_confidence": 0.9061
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      675.2,
+      535.4,
+      872.2,
+      929.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.6073,
+     "role_confidence": 0.687,
+     "det_confidence": 0.884
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      903.6,
+      73.2,
+      1094.6,
+      520.7
+     ],
+     "role": "Striker",
+     "confidence": 0.5966,
+     "role_confidence": 0.8683,
+     "det_confidence": 0.6871
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      962.5,
+      217.3,
+      1087.1,
+      516.6
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.1505,
+     "role_confidence": 0.1725,
+     "det_confidence": 0.8727
+    }
+   ]
+  },
+  {
+   "frame_index": 15,
+   "timestamp": 0.4965,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1438.9,
+      597.9,
+      1601.7,
+      967.6
+     ],
+     "role": "Other Person",
+     "confidence": 0.4393,
+     "role_confidence": 0.4922,
+     "det_confidence": 0.8925
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      658.2,
+      539.3,
+      859.5,
+      936.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.5996,
+     "role_confidence": 0.7081,
+     "det_confidence": 0.8467
+    },
+    {
+     "track_id": 4,
+     "bbox": [
+      899.9,
+      71.0,
+      1096.9,
+      535.7
+     ],
+     "role": "Striker",
+     "confidence": 0.5437,
+     "role_confidence": 0.8578,
+     "det_confidence": 0.6338
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      958.1,
+      218.3,
+      1088.2,
+      530.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2029,
+     "role_confidence": 0.2393,
+     "det_confidence": 0.8481
+    }
+   ]
+  },
+  {
+   "frame_index": 16,
+   "timestamp": 0.5296,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1469.9,
+      620.0,
+      1618.5,
+      956.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.4663,
+     "role_confidence": 0.5308,
+     "det_confidence": 0.8785
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      646.9,
+      569.4,
+      838.9,
+      935.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.5533,
+     "role_confidence": 0.7314,
+     "det_confidence": 0.7565
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      954.3,
+      234.3,
+      1087.7,
+      554.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2479,
+     "role_confidence": 0.2828,
+     "det_confidence": 0.8765
+    }
+   ]
+  },
+  {
+   "frame_index": 17,
+   "timestamp": 0.5627,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1504.0,
+      647.2,
+      1637.8,
+      942.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.3945,
+     "role_confidence": 0.4495,
+     "det_confidence": 0.8775
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      631.9,
+      613.3,
+      808.4,
+      933.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.3441,
+     "role_confidence": 0.6721,
+     "det_confidence": 0.5119
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      949.5,
+      245.4,
+      1087.0,
+      574.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2683,
+     "role_confidence": 0.3072,
+     "det_confidence": 0.8732
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      874.2,
+      39.3,
+      1038.0,
+      263.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.3543,
+     "role_confidence": 0.4423,
+     "det_confidence": 0.8011
+    }
+   ]
+  },
+  {
+   "frame_index": 18,
+   "timestamp": 0.5958,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1534.5,
+      670.6,
+      1658.4,
+      934.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.2927,
+     "role_confidence": 0.3609,
+     "det_confidence": 0.8109
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      629.5,
+      673.1,
+      784.5,
+      933.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.3276,
+     "role_confidence": 0.6385,
+     "det_confidence": 0.5131
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      943.7,
+      252.5,
+      1088.0,
+      597.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3174,
+     "role_confidence": 0.3574,
+     "det_confidence": 0.8882
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      866.2,
+      30.7,
+      1041.9,
+      271.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.3401,
+     "role_confidence": 0.4677,
+     "det_confidence": 0.7271
+    }
+   ]
+  },
+  {
+   "frame_index": 19,
+   "timestamp": 0.6289,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9167
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1567.6,
+      692.6,
+      1684.8,
+      931.8
+     ],
+     "role": "Other Person",
+     "confidence": 0.2148,
+     "role_confidence": 0.2834,
+     "det_confidence": 0.7577
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      634.5,
+      744.7,
+      762.8,
+      939.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.3055,
+     "role_confidence": 0.5566,
+     "det_confidence": 0.5487
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      937.1,
+      261.1,
+      1087.9,
+      621.3
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4381,
+     "role_confidence": 0.4966,
+     "det_confidence": 0.8822
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      857.3,
+      21.2,
+      1042.6,
+      275.4
+     ],
+     "role": "Umpire",
+     "confidence": 0.3453,
+     "role_confidence": 0.5254,
+     "det_confidence": 0.6572
+    }
+   ]
+  },
+  {
+   "frame_index": 20,
+   "timestamp": 0.662,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1576.2,
+      698.9,
+      1694.1,
+      930.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.2028,
+     "role_confidence": 0.2667,
+     "det_confidence": 0.7604
+    },
+    {
+     "track_id": 3,
+     "bbox": [
+      633.8,
+      766.3,
+      759.0,
+      940.5
+     ],
+     "role": "Other Person",
+     "confidence": 0.2627,
+     "role_confidence": 0.467,
+     "det_confidence": 0.5626
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      934.7,
+      264.1,
+      1088.1,
+      629.4
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5127,
+     "role_confidence": 0.5808,
+     "det_confidence": 0.8828
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      854.5,
+      18.1,
+      1042.7,
+      277.1
+     ],
+     "role": "Umpire",
+     "confidence": 0.3724,
+     "role_confidence": 0.5674,
+     "det_confidence": 0.6563
+    }
+   ]
+  },
+  {
+   "frame_index": 21,
+   "timestamp": 0.6951,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1593.8,
+      713.4,
+      1713.3,
+      936.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.1267,
+     "role_confidence": 0.2478,
+     "det_confidence": 0.5113
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      930.3,
+      274.9,
+      1084.6,
+      639.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5485,
+     "role_confidence": 0.6425,
+     "det_confidence": 0.8536
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      846.8,
+      8.3,
+      1044.8,
+      281.6
+     ],
+     "role": "Umpire",
+     "confidence": 0.3081,
+     "role_confidence": 0.4962,
+     "det_confidence": 0.621
+    }
+   ]
+  },
+  {
+   "frame_index": 22,
+   "timestamp": 0.7282,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      916.8,
+      277.0,
+      1081.3,
+      661.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5208,
+     "role_confidence": 0.5959,
+     "det_confidence": 0.874
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      839.4,
+      0.7,
+      1045.1,
+      286.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.3784,
+     "role_confidence": 0.4613,
+     "det_confidence": 0.8202
+    }
+   ]
+  },
+  {
+   "frame_index": 23,
+   "timestamp": 0.7613,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      903.3,
+      286.9,
+      1074.9,
+      677.4
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4909,
+     "role_confidence": 0.5656,
+     "det_confidence": 0.8679
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      830.1,
+      0.0,
+      1039.1,
+      291.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.462,
+     "role_confidence": 0.5261,
+     "det_confidence": 0.8782
+    }
+   ]
+  },
+  {
+   "frame_index": 24,
+   "timestamp": 0.7944,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      883.4,
+      291.3,
+      1065.8,
+      690.2
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.496,
+     "role_confidence": 0.5549,
+     "det_confidence": 0.8937
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      814.6,
+      0.0,
+      1023.6,
+      294.3
+     ],
+     "role": "Umpire",
+     "confidence": 0.4584,
+     "role_confidence": 0.5777,
+     "det_confidence": 0.7935
+    }
+   ]
+  },
+  {
+   "frame_index": 25,
+   "timestamp": 0.8275,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1673.3,
+      783.0,
+      1815.6,
+      1042.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.1651,
+     "role_confidence": 0.2537,
+     "det_confidence": 0.6506
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      869.9,
+      292.1,
+      1065.7,
+      704.3
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4029,
+     "role_confidence": 0.4475,
+     "det_confidence": 0.9002
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      792.0,
+      0.0,
+      996.6,
+      294.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.4061,
+     "role_confidence": 0.5743,
+     "det_confidence": 0.7072
+    }
+   ]
+  },
+  {
+   "frame_index": 26,
+   "timestamp": 0.8606,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1679.0,
+      789.5,
+      1826.7,
+      1052.8
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3636,
+     "role_confidence": 0.5655,
+     "det_confidence": 0.6431
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      862.8,
+      292.1,
+      1067.9,
+      709.1
+     ],
+     "role": "Striker",
+     "confidence": 0.4039,
+     "role_confidence": 0.4489,
+     "det_confidence": 0.8998
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      783.8,
+      0.0,
+      984.1,
+      294.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.3582,
+     "role_confidence": 0.5095,
+     "det_confidence": 0.703
+    }
+   ]
+  },
+  {
+   "frame_index": 27,
+   "timestamp": 0.8937,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1683.9,
+      799.0,
+      1825.4,
+      1055.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3753,
+     "role_confidence": 0.6247,
+     "det_confidence": 0.6007
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      855.1,
+      293.8,
+      1071.4,
+      718.9
+     ],
+     "role": "Striker",
+     "confidence": 0.351,
+     "role_confidence": 0.3984,
+     "det_confidence": 0.8811
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      782.4,
+      0.0,
+      981.1,
+      293.7
+     ],
+     "role": "Umpire",
+     "confidence": 0.3643,
+     "role_confidence": 0.4883,
+     "det_confidence": 0.7461
+    }
+   ]
+  },
+  {
+   "frame_index": 28,
+   "timestamp": 0.9268,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1706.4,
+      813.6,
+      1852.0,
+      1074.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.1384,
+     "role_confidence": 0.7124,
+     "det_confidence": 0.1943
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      853.5,
+      303.3,
+      1072.0,
+      717.6
+     ],
+     "role": "Striker",
+     "confidence": 0.4408,
+     "role_confidence": 0.4945,
+     "det_confidence": 0.8914
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      798.8,
+      0.0,
+      994.4,
+      296.3
+     ],
+     "role": "Umpire",
+     "confidence": 0.2321,
+     "role_confidence": 0.5118,
+     "det_confidence": 0.4534
+    }
+   ]
+  },
+  {
+   "frame_index": 29,
+   "timestamp": 0.9599,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1721.9,
+      828.7,
+      1864.1,
+      1078.5
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.2005,
+     "role_confidence": 0.7345,
+     "det_confidence": 0.273
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      849.7,
+      312.8,
+      1074.3,
+      725.0
+     ],
+     "role": "Striker",
+     "confidence": 0.523,
+     "role_confidence": 0.5951,
+     "det_confidence": 0.8789
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      773.8,
+      0.0,
+      968.9,
+      292.6
+     ],
+     "role": "Umpire",
+     "confidence": 0.2702,
+     "role_confidence": 0.4922,
+     "det_confidence": 0.5488
+    }
+   ]
+  },
+  {
+   "frame_index": 30,
+   "timestamp": 0.993,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 2,
+     "bbox": [
+      1729.8,
+      838.6,
+      1871.4,
+      1079.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.201,
+     "role_confidence": 0.7658,
+     "det_confidence": 0.2625
+    },
+    {
+     "track_id": 6,
+     "bbox": [
+      849.1,
+      321.0,
+      1080.6,
+      735.8
+     ],
+     "role": "Striker",
+     "confidence": 0.4822,
+     "role_confidence": 0.5456,
+     "det_confidence": 0.8837
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      753.7,
+      0.0,
+      951.1,
+      289.0
+     ],
+     "role": "Umpire",
+     "confidence": 0.1997,
+     "role_confidence": 0.4743,
+     "det_confidence": 0.421
+    }
+   ]
+  },
+  {
+   "frame_index": 31,
+   "timestamp": 1.0261,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      850.5,
+      328.5,
+      1085.2,
+      741.5
+     ],
+     "role": "Striker",
+     "confidence": 0.5633,
+     "role_confidence": 0.6396,
+     "det_confidence": 0.8807
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      770.5,
+      0.0,
+      969.5,
+      294.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.172,
+     "role_confidence": 0.5833,
+     "det_confidence": 0.2949
+    }
+   ]
+  },
+  {
+   "frame_index": 32,
+   "timestamp": 1.0592,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      850.1,
+      330.9,
+      1088.1,
+      743.2
+     ],
+     "role": "Striker",
+     "confidence": 0.6305,
+     "role_confidence": 0.7165,
+     "det_confidence": 0.8801
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      778.2,
+      0.0,
+      976.6,
+      296.2
+     ],
+     "role": "Umpire",
+     "confidence": 0.193,
+     "role_confidence": 0.6221,
+     "det_confidence": 0.3103
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      492.7,
+      794.6,
+      699.5,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.2354,
+     "role_confidence": 0.4067,
+     "det_confidence": 0.5787
+    }
+   ]
+  },
+  {
+   "frame_index": 33,
+   "timestamp": 1.0923,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      853.0,
+      341.2,
+      1091.7,
+      748.3
+     ],
+     "role": "Striker",
+     "confidence": 0.5827,
+     "role_confidence": 0.6651,
+     "det_confidence": 0.8761
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      787.2,
+      0.0,
+      984.4,
+      299.7
+     ],
+     "role": "Umpire",
+     "confidence": 0.1271,
+     "role_confidence": 0.5796,
+     "det_confidence": 0.2193
+    }
+   ]
+  },
+  {
+   "frame_index": 34,
+   "timestamp": 1.1254,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      853.1,
+      358.6,
+      1091.5,
+      757.7
+     ],
+     "role": "Striker",
+     "confidence": 0.5503,
+     "role_confidence": 0.6468,
+     "det_confidence": 0.8507
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      736.0,
+      0.0,
+      946.3,
+      304.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.2135,
+     "role_confidence": 0.6047,
+     "det_confidence": 0.353
+    }
+   ]
+  },
+  {
+   "frame_index": 35,
+   "timestamp": 1.1585,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9166
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      845.3,
+      357.8,
+      1094.5,
+      769.3
+     ],
+     "role": "Striker",
+     "confidence": 0.5055,
+     "role_confidence": 0.6469,
+     "det_confidence": 0.7814
+    }
+   ]
+  },
+  {
+   "frame_index": 36,
+   "timestamp": 1.1916,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      841.6,
+      373.0,
+      1093.1,
+      781.1
+     ],
+     "role": "Striker",
+     "confidence": 0.5408,
+     "role_confidence": 0.7047,
+     "det_confidence": 0.7674
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      470.8,
+      788.3,
+      679.9,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.2524,
+     "role_confidence": 0.46,
+     "det_confidence": 0.5488
+    }
+   ]
+  },
+  {
+   "frame_index": 37,
+   "timestamp": 1.2248,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      841.0,
+      385.7,
+      1092.6,
+      788.5
+     ],
+     "role": "Striker",
+     "confidence": 0.5348,
+     "role_confidence": 0.6756,
+     "det_confidence": 0.7917
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      465.4,
+      777.5,
+      679.2,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.3365,
+     "role_confidence": 0.5382,
+     "det_confidence": 0.6253
+    }
+   ]
+  },
+  {
+   "frame_index": 38,
+   "timestamp": 1.2579,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      840.1,
+      390.2,
+      1093.3,
+      790.5
+     ],
+     "role": "Striker",
+     "confidence": 0.513,
+     "role_confidence": 0.6524,
+     "det_confidence": 0.7864
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      464.8,
+      773.7,
+      678.2,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.3925,
+     "role_confidence": 0.5939,
+     "det_confidence": 0.6608
+    }
+   ]
+  },
+  {
+   "frame_index": 39,
+   "timestamp": 1.291,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      836.9,
+      395.6,
+      1091.9,
+      792.3
+     ],
+     "role": "Striker",
+     "confidence": 0.4823,
+     "role_confidence": 0.6189,
+     "det_confidence": 0.7793
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      456.6,
+      751.1,
+      680.1,
+      1078.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.3172,
+     "role_confidence": 0.611,
+     "det_confidence": 0.5192
+    }
+   ]
+  },
+  {
+   "frame_index": 40,
+   "timestamp": 1.3241,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      821.7,
+      398.2,
+      1073.8,
+      787.4
+     ],
+     "role": "Striker",
+     "confidence": 0.5076,
+     "role_confidence": 0.6703,
+     "det_confidence": 0.7573
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      619.9,
+      0.0,
+      856.6,
+      324.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.2846,
+     "role_confidence": 0.5613,
+     "det_confidence": 0.5071
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      441.7,
+      729.6,
+      676.3,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.1058,
+     "role_confidence": 0.6215,
+     "det_confidence": 0.1702
+    }
+   ]
+  },
+  {
+   "frame_index": 41,
+   "timestamp": 1.3572,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      806.2,
+      389.7,
+      1067.3,
+      797.2
+     ],
+     "role": "Striker",
+     "confidence": 0.4581,
+     "role_confidence": 0.6153,
+     "det_confidence": 0.7444
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      600.2,
+      0.0,
+      849.8,
+      329.8
+     ],
+     "role": "Umpire",
+     "confidence": 0.2233,
+     "role_confidence": 0.4704,
+     "det_confidence": 0.4746
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      425.9,
+      712.0,
+      666.2,
+      1079.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.1141,
+     "role_confidence": 0.5379,
+     "det_confidence": 0.2122
+    }
+   ]
+  },
+  {
+   "frame_index": 42,
+   "timestamp": 1.3903,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      817.7,
+      396.9,
+      1090.9,
+      816.8
+     ],
+     "role": "Striker",
+     "confidence": 0.4455,
+     "role_confidence": 0.6097,
+     "det_confidence": 0.7308
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      598.7,
+      0.0,
+      858.8,
+      336.9
+     ],
+     "role": "Umpire",
+     "confidence": 0.0973,
+     "role_confidence": 0.3789,
+     "det_confidence": 0.2569
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      419.2,
+      700.9,
+      647.8,
+      1053.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.0784,
+     "role_confidence": 0.4275,
+     "det_confidence": 0.1835
+    }
+   ]
+  },
+  {
+   "frame_index": 43,
+   "timestamp": 1.4234,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9165
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      823.4,
+      411.4,
+      1100.2,
+      829.7
+     ],
+     "role": "Striker",
+     "confidence": 0.4338,
+     "role_confidence": 0.6089,
+     "det_confidence": 0.7124
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      602.9,
+      4.4,
+      866.4,
+      341.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.1784,
+     "role_confidence": 0.586,
+     "det_confidence": 0.3044
+    }
+   ]
+  },
+  {
+   "frame_index": 44,
+   "timestamp": 1.4565,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      824.7,
+      417.5,
+      1104.9,
+      834.4
+     ],
+     "role": "Striker",
+     "confidence": 0.4037,
+     "role_confidence": 0.5648,
+     "det_confidence": 0.7148
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      604.2,
+      6.1,
+      870.7,
+      343.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.2046,
+     "role_confidence": 0.6149,
+     "det_confidence": 0.3328
+    }
+   ]
+  },
+  {
+   "frame_index": 45,
+   "timestamp": 1.4896,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      825.6,
+      430.6,
+      1107.0,
+      842.1
+     ],
+     "role": "Striker",
+     "confidence": 0.3443,
+     "role_confidence": 0.4972,
+     "det_confidence": 0.6924
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      616.5,
+      20.7,
+      875.8,
+      346.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.1385,
+     "role_confidence": 0.5754,
+     "det_confidence": 0.2408
+    }
+   ]
+  },
+  {
+   "frame_index": 46,
+   "timestamp": 1.5227,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      823.9,
+      410.6,
+      1124.1,
+      847.6
+     ],
+     "role": "Striker",
+     "confidence": 0.3599,
+     "role_confidence": 0.4577,
+     "det_confidence": 0.7865
+    },
+    {
+     "track_id": 8,
+     "bbox": [
+      386.3,
+      729.5,
+      612.3,
+      1075.3
+     ],
+     "role": "Other Person",
+     "confidence": 0.1845,
+     "role_confidence": 0.376,
+     "det_confidence": 0.4907
+    }
+   ]
+  },
+  {
+   "frame_index": 47,
+   "timestamp": 1.5558,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      822.2,
+      428.2,
+      1125.7,
+      867.5
+     ],
+     "role": "Striker",
+     "confidence": 0.3354,
+     "role_confidence": 0.4257,
+     "det_confidence": 0.7878
+    }
+   ]
+  },
+  {
+   "frame_index": 48,
+   "timestamp": 1.5889,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      822.3,
+      434.8,
+      1129.4,
+      877.6
+     ],
+     "role": "Striker",
+     "confidence": 0.277,
+     "role_confidence": 0.3424,
+     "det_confidence": 0.809
+    }
+   ]
+  },
+  {
+   "frame_index": 49,
+   "timestamp": 1.622,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      821.7,
+      436.3,
+      1136.0,
+      888.3
+     ],
+     "role": "Other Person",
+     "confidence": 0.3767,
+     "role_confidence": 0.465,
+     "det_confidence": 0.81
+    }
+   ]
+  },
+  {
+   "frame_index": 50,
+   "timestamp": 1.6551,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      821.3,
+      436.7,
+      1138.6,
+      892.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.361,
+     "role_confidence": 0.4457,
+     "det_confidence": 0.8099
+    }
+   ]
+  },
+  {
+   "frame_index": 51,
+   "timestamp": 1.6882,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      821.7,
+      440.2,
+      1140.6,
+      897.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.3288,
+     "role_confidence": 0.4033,
+     "det_confidence": 0.8153
+    }
+   ]
+  },
+  {
+   "frame_index": 52,
+   "timestamp": 1.7213,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      824.5,
+      441.3,
+      1146.2,
+      902.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.2385,
+     "role_confidence": 0.2988,
+     "det_confidence": 0.7983
+    }
+   ]
+  },
+  {
+   "frame_index": 53,
+   "timestamp": 1.7544,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      808.2,
+      423.6,
+      1140.4,
+      908.6
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4389,
+     "role_confidence": 0.5304,
+     "det_confidence": 0.8275
+    }
+   ]
+  },
+  {
+   "frame_index": 54,
+   "timestamp": 1.7875,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      817.5,
+      418.8,
+      1155.3,
+      914.8
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.493,
+     "role_confidence": 0.5879,
+     "det_confidence": 0.8386
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      409.1,
+      58.0,
+      587.7,
+      389.1
+     ],
+     "role": "Striker",
+     "confidence": 0.3738,
+     "role_confidence": 0.5586,
+     "det_confidence": 0.6692
+    }
+   ]
+  },
+  {
+   "frame_index": 55,
+   "timestamp": 1.8206,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      825.3,
+      416.7,
+      1165.5,
+      918.8
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4716,
+     "role_confidence": 0.5742,
+     "det_confidence": 0.8215
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      481.9,
+      51.5,
+      765.2,
+      396.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.4106,
+     "role_confidence": 0.5082,
+     "det_confidence": 0.8079
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      396.1,
+      52.5,
+      581.0,
+      396.4
+     ],
+     "role": "Striker",
+     "confidence": 0.3193,
+     "role_confidence": 0.5548,
+     "det_confidence": 0.5756
+    }
+   ]
+  },
+  {
+   "frame_index": 56,
+   "timestamp": 1.8537,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      828.8,
+      415.8,
+      1168.7,
+      920.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4532,
+     "role_confidence": 0.5566,
+     "det_confidence": 0.8141
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      473.3,
+      52.7,
+      763.7,
+      397.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.3662,
+     "role_confidence": 0.4544,
+     "det_confidence": 0.8059
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      392.7,
+      50.9,
+      579.1,
+      398.6
+     ],
+     "role": "Striker",
+     "confidence": 0.3135,
+     "role_confidence": 0.5431,
+     "det_confidence": 0.5772
+    }
+   ]
+  },
+  {
+   "frame_index": 57,
+   "timestamp": 1.8868,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      835.6,
+      418.0,
+      1172.4,
+      923.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4842,
+     "role_confidence": 0.5605,
+     "det_confidence": 0.8639
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      421.8,
+      42.6,
+      729.1,
+      402.3
+     ],
+     "role": "Other Person",
+     "confidence": 0.2857,
+     "role_confidence": 0.4792,
+     "det_confidence": 0.5962
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      387.4,
+      41.1,
+      583.4,
+      406.5
+     ],
+     "role": "Striker",
+     "confidence": 0.1473,
+     "role_confidence": 0.4599,
+     "det_confidence": 0.3203
+    }
+   ]
+  },
+  {
+   "frame_index": 58,
+   "timestamp": 1.9199,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      841.8,
+      420.7,
+      1177.3,
+      928.8
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4275,
+     "role_confidence": 0.4819,
+     "det_confidence": 0.8872
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      397.4,
+      34.5,
+      722.3,
+      409.3
+     ],
+     "role": "Other Person",
+     "confidence": 0.2964,
+     "role_confidence": 0.5228,
+     "det_confidence": 0.567
+    }
+   ]
+  },
+  {
+   "frame_index": 59,
+   "timestamp": 1.953,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9164
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      855.9,
+      427.7,
+      1185.2,
+      931.4
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4921,
+     "role_confidence": 0.5315,
+     "det_confidence": 0.9259
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      387.2,
+      24.9,
+      731.8,
+      423.6
+     ],
+     "role": "Other Person",
+     "confidence": 0.4421,
+     "role_confidence": 0.5719,
+     "det_confidence": 0.7731
+    }
+   ]
+  },
+  {
+   "frame_index": 60,
+   "timestamp": 1.9861,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9163
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      871.5,
+      429.7,
+      1196.9,
+      931.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5341,
+     "role_confidence": 0.5809,
+     "det_confidence": 0.9194
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      345.8,
+      18.8,
+      700.0,
+      431.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.4202,
+     "role_confidence": 0.596,
+     "det_confidence": 0.705
+    }
+   ]
+  },
+  {
+   "frame_index": 61,
+   "timestamp": 2.0192,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9163
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      885.7,
+      433.3,
+      1207.6,
+      933.6
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5177,
+     "role_confidence": 0.5896,
+     "det_confidence": 0.8781
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      329.6,
+      20.8,
+      685.5,
+      440.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.3829,
+     "role_confidence": 0.6326,
+     "det_confidence": 0.6052
+    }
+   ]
+  },
+  {
+   "frame_index": 62,
+   "timestamp": 2.0523,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9163
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      891.6,
+      434.4,
+      1211.2,
+      935.2
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5583,
+     "role_confidence": 0.6362,
+     "det_confidence": 0.8777
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      322.7,
+      21.2,
+      678.1,
+      443.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.3997,
+     "role_confidence": 0.6822,
+     "det_confidence": 0.5859
+    }
+   ]
+  },
+  {
+   "frame_index": 63,
+   "timestamp": 2.0854,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9163
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      914.2,
+      437.3,
+      1225.9,
+      936.2
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5697,
+     "role_confidence": 0.6446,
+     "det_confidence": 0.8838
+    }
+   ]
+  },
+  {
+   "frame_index": 64,
+   "timestamp": 2.1185,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      924.8,
+      435.5,
+      1250.7,
+      972.2
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5755,
+     "role_confidence": 0.6433,
+     "det_confidence": 0.8946
+    }
+   ]
+  },
+  {
+   "frame_index": 65,
+   "timestamp": 2.1516,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      930.7,
+      439.9,
+      1262.8,
+      998.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5556,
+     "role_confidence": 0.6236,
+     "det_confidence": 0.8909
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      340.1,
+      34.4,
+      719.5,
+      470.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.4664,
+     "role_confidence": 0.6954,
+     "det_confidence": 0.6707
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      223.5,
+      31.1,
+      454.8,
+      449.6
+     ],
+     "role": "Other Person",
+     "confidence": 0.3189,
+     "role_confidence": 0.5563,
+     "det_confidence": 0.5732
+    }
+   ]
+  },
+  {
+   "frame_index": 66,
+   "timestamp": 2.1847,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      964.7,
+      438.9,
+      1265.2,
+      954.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.5166,
+     "role_confidence": 0.615,
+     "det_confidence": 0.8399
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      339.2,
+      40.5,
+      745.6,
+      509.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.5572,
+     "role_confidence": 0.7698,
+     "det_confidence": 0.7238
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      217.8,
+      31.9,
+      432.9,
+      405.2
+     ],
+     "role": "Other Person",
+     "confidence": 0.5717,
+     "role_confidence": 0.704,
+     "det_confidence": 0.812
+    }
+   ]
+  },
+  {
+   "frame_index": 67,
+   "timestamp": 2.2178,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      946.7,
+      440.4,
+      1282.5,
+      1029.9
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.4316,
+     "role_confidence": 0.5395,
+     "det_confidence": 0.8
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      345.7,
+      42.0,
+      739.8,
+      502.9
+     ],
+     "role": "Other Person",
+     "confidence": 0.6159,
+     "role_confidence": 0.7878,
+     "det_confidence": 0.7818
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      217.7,
+      34.1,
+      428.6,
+      385.8
+     ],
+     "role": "Other Person",
+     "confidence": 0.3987,
+     "role_confidence": 0.7929,
+     "det_confidence": 0.5028
+    }
+   ]
+  },
+  {
+   "frame_index": 68,
+   "timestamp": 2.2509,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      946.1,
+      441.1,
+      1286.0,
+      1051.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.413,
+     "role_confidence": 0.5031,
+     "det_confidence": 0.8208
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      350.1,
+      42.5,
+      736.1,
+      499.4
+     ],
+     "role": "Other Person",
+     "confidence": 0.6231,
+     "role_confidence": 0.7969,
+     "det_confidence": 0.7818
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      216.5,
+      35.1,
+      429.7,
+      378.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.4315,
+     "role_confidence": 0.8197,
+     "det_confidence": 0.5265
+    }
+   ]
+  },
+  {
+   "frame_index": 69,
+   "timestamp": 2.284,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      942.8,
+      433.5,
+      1275.9,
+      1034.5
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3063,
+     "role_confidence": 0.4271,
+     "det_confidence": 0.7172
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      354.2,
+      44.6,
+      733.3,
+      499.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.5874,
+     "role_confidence": 0.7772,
+     "det_confidence": 0.7558
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      203.6,
+      35.9,
+      460.8,
+      451.7
+     ],
+     "role": "Other Person",
+     "confidence": 0.5901,
+     "role_confidence": 0.8567,
+     "det_confidence": 0.6888
+    }
+   ]
+  },
+  {
+   "frame_index": 70,
+   "timestamp": 2.3171,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      949.9,
+      428.7,
+      1289.7,
+      1052.0
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3301,
+     "role_confidence": 0.4419,
+     "det_confidence": 0.747
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      366.1,
+      45.3,
+      739.4,
+      500.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.5373,
+     "role_confidence": 0.754,
+     "det_confidence": 0.7127
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      219.9,
+      37.1,
+      490.6,
+      472.3
+     ],
+     "role": "Other Person",
+     "confidence": 0.6196,
+     "role_confidence": 0.8776,
+     "det_confidence": 0.706
+    }
+   ]
+  },
+  {
+   "frame_index": 71,
+   "timestamp": 2.3502,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      966.9,
+      423.1,
+      1311.8,
+      1073.1
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.3492,
+     "role_confidence": 0.4302,
+     "det_confidence": 0.8118
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      367.6,
+      45.1,
+      739.1,
+      502.1
+     ],
+     "role": "Other Person",
+     "confidence": 0.5302,
+     "role_confidence": 0.7113,
+     "det_confidence": 0.7454
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      232.5,
+      39.6,
+      512.0,
+      491.6
+     ],
+     "role": "Other Person",
+     "confidence": 0.7341,
+     "role_confidence": 0.9051,
+     "det_confidence": 0.8111
+    }
+   ]
+  },
+  {
+   "frame_index": 72,
+   "timestamp": 2.3833,
+   "scene_cut": false,
+   "event": {
+    "label": "Wide",
+    "confidence": 0.9162
+   },
+   "detections": [
+    {
+     "track_id": 6,
+     "bbox": [
+      1001.0,
+      418.8,
+      1333.9,
+      1069.4
+     ],
+     "role": "Non-Striker",
+     "confidence": 0.385,
+     "role_confidence": 0.4603,
+     "det_confidence": 0.8364
+    },
+    {
+     "track_id": 7,
+     "bbox": [
+      337.2,
+      47.1,
+      715.1,
+      506.0
+     ],
+     "role": "Other Person",
+     "confidence": 0.5571,
+     "role_confidence": 0.7243,
+     "det_confidence": 0.7691
+    },
+    {
+     "track_id": 9,
+     "bbox": [
+      253.9,
+      40.7,
+      517.2,
+      470.6
+     ],
+     "role": "Other Person",
+     "confidence": 0.4424,
+     "role_confidence": 0.9066,
+     "det_confidence": 0.488
+    }
+   ]
+  }
+ ]
+}
